@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fc;
+    padding: 24px;
+}
+
+h1 {
+    color: #312e81;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+h4 {
+    color: #4f46e5;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+/* ===== כפתורי הסינון ===== */
+.buttons-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+.buttons-container button {
+    padding: 9px 16px;
+    border: 1.5px solid #4f46e5;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #312e81;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.buttons-container button:hover {
+    background-color: #eef2ff;
+}
+
+/* הכפתור שנבחר */
+.buttons-container button.active {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+/* ===== גריד הכרטיסים ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gbox {
+    background-color: #ffffff;
+    border: 1.5px solid #c7d2fe;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.gbox h2 {
+    color: #4f46e5;
+}
+
+.gbox p {
+    color: #374151;
+    line-height: 1.5;
+}
+
+.gbox img {
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: auto;
+}
+
+@media (max-width: 1200px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gbox img {
+        display: none;
+    }
+}
